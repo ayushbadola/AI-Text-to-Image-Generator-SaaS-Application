@@ -1,7 +1,7 @@
 # Imagify
 
 ## Live Demo
-[Click here to view the live demo]((https://text-to-image-generator-frontend.onrender.com))
+[Click here to view the live demo](https://text-to-image-generator-frontend.onrender.com)
 
 ## Description
 
